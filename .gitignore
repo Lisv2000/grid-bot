@@ -1,0 +1,30 @@
+# Секреты и локальная конфигурация — НИКОГДА не коммитить
+secrets.local.json
+*.local.json
+.env
+.env.*
+*.token
+
+# Живое состояние, журналы, служебные файлы ботов
+*_state.json
+*_state.json.*
+*.log
+*.log.old
+*.bak_*
+.bot.lock
+.restarted
+killswitch.txt
+__pycache__/
+*.py[cod]
+vendor/out/
+out/
+
+# Python
+.venv/
+venv/
+
+# ОС и редакторы
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
